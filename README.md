@@ -51,12 +51,12 @@ Hi, I'm **Xianhua Zeng** — a clinical statistical programmer who believes no p
 
 | Project | Description |
 |---|---|
-| 🌟 [**rtfqc**](https://github.com/XianhuaZeng/rtfqc) | Compare clinical RTF tables & listings cell by cell against independent QC data — in R, without Word, LibreOffice or Pandoc |
-| 🖥️ [**SCE**](https://github.com/XianhuaZeng/SCE) | Browser-based Statistical Computing Environment — edit, run & review SAS programs in one web UI (React · Node.js · Express) |
-| 📊 [**PharmaSUG-China**](https://github.com/XianhuaZeng/PharmaSUG-China) | Papers, presentations & SAS code for PharmaSUG China |
+| 🌟 [**rtfqc**](https://github.com/XianhuaZeng/rtfqc) | Cell-by-cell QC of clinical RTF tables & listings against independent QC data — pure R, no Word or Pandoc |
+| 🖥️ [**SCE**](https://github.com/XianhuaZeng/SCE) | Statistical Computing Environment in the browser — edit, run & review SAS programs in one web UI |
+| 📊 [**PharmaSUG&#8209;China**](https://github.com/XianhuaZeng/PharmaSUG-China) | Papers, presentations & SAS code for PharmaSUG China |
 | 📊 [**PharmaSUG**](https://github.com/XianhuaZeng/PharmaSUG) | Papers, presentations & SAS/Python apps for PharmaSUG |
-| 💻 [**Programming-SAS**](https://github.com/XianhuaZeng/Programming-SAS) | Personal SAS programming recipes |
-| 🐚 [**Shell-scripts**](https://github.com/XianhuaZeng/Shell-scripts) | My shell scripts |
+| 💻 [**Programming&#8209;SAS**](https://github.com/XianhuaZeng/Programming-SAS) | Personal SAS programming recipes |
+| 🐚 [**Shell&#8209;scripts**](https://github.com/XianhuaZeng/Shell-scripts) | My shell scripts |
 
 ## 📈 GitHub Stats
 
