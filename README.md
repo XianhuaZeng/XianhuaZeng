@@ -54,6 +54,7 @@ Hi, I'm **Xianhua Zeng** — a clinical statistical programmer who believes no p
 - 📊 [**PharmaSUG-China**](https://github.com/XianhuaZeng/PharmaSUG-China) — Papers, presentations & SAS code for PharmaSUG China
 - 📊 [**PharmaSUG**](https://github.com/XianhuaZeng/PharmaSUG) — Papers, presentations & SAS/Python apps for PharmaSUG
 - 💻 [**Programming-SAS**](https://github.com/XianhuaZeng/Programming-SAS) — Personal SAS programming recipes
+- 🧰 [**Projects**](https://github.com/XianhuaZeng/Projects) — Desktop tools for Word/PDF automation: convert, bookmark, add TOCs & deduplicate documents (Python · Word COM)
 - 🐚 [**Shell-scripts**](https://github.com/XianhuaZeng/Shell-scripts) — My shell scripts
 
 ## 📈 GitHub Stats
